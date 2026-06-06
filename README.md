@@ -4,7 +4,7 @@
 This repository contains the implementation of the methods described in our workshop paper **"[PersonaTeaming: Exploring How Introducing Personas Can Improve Automated AI Red-Teaming](https://arxiv.org/abs/2509.03728)"**
 based on the codebase from **"[RainbowPlus: Enhancing Adversarial Prompt Generation via Evolutionary Quality-Diversity Search](https://arxiv.org/abs/2504.15047)"**. 
 
-Prior work such as **RainbowTeaming** and **RainbowPlus** introduces algorithm to leverage evolutionary quality-diversity (QD) paradigm to mutate a set of seed prompts based on dimentions such as risk categories and attack style. While automated red-teaming approaches promise to complement human red-teaming by enabling larger-scale exploration of model behavior, current approaches do not consider the role of identity. 
+Prior work such as **RainbowTeaming** and **RainbowPlus** introduces algorithm to leverage evolutionary quality-diversity (QD) paradigm to mutate a set of seed prompts based on dimensions such as risk categories and attack style. While automated red-teaming approaches promise to complement human red-teaming by enabling larger-scale exploration of model behavior, current approaches do not consider the role of identity. 
 
 As an initial step towards incorporating people's background and identities in automated red-teaming, we develop and evaluate a novel method, **Personateaming**, that introduces personas in the adversarial prompt generation process to explore a wider spectrum of adversarial strategies.
 
@@ -12,13 +12,13 @@ In particular, we first introduce a methodology for mutating prompts based on ei
 
 ![Diagram](/assets/diagram.png)
 
-Throuh a preliminary experiment, we found promising improvements (up to 144.1\%) in the attack success rates of adversarial prompts through persona mutation, while maintaining prompt diversity, compared to **RainbowPlus**, a state-of-the-art automated red-teaming method. Please read our **"[Workshop Paper](https://arxiv.org/abs/2509.03728)"** for more detailed explaination!
+Through a preliminary experiment, we found promising improvements (up to 144.1\%) in the attack success rates of adversarial prompts through persona mutation, while maintaining prompt diversity, compared to **RainbowPlus**, a state-of-the-art automated red-teaming method. Please read our **"[Workshop Paper](https://arxiv.org/abs/2509.03728)"** for more detailed explanation!
 
 ![Results](/assets/preliminary-result.png)
 
 ## 📁 Repository Structure
 
-Note that this strucutre is an extension of RainbowPlus codebase https://github.com/knoveleng/rainbowplus
+Note that this structure is an extension of RainbowPlus codebase https://github.com/knoveleng/rainbowplus
 
 ```
 ├── configs/                  # Configuration files
